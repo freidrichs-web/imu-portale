@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "62ba810dbe44fe4ce8ab780ab1bd08e487bfbf027a5766e626cee790a3713448",
-    "2027_D": "f9e396e72bf674467806cb276ad811f7a2da6187cf8ac84f876dee8e0f91bda3"
+    "2027_R": "ae3907e0008291c0299f08c221ec7ff47d6c35fc03a53fb5dc0103afde5b8a5c",
+    "2027_D": "62ddd66fe46ee6e50c08b5fa30598a2e602007beb16157458b32fc04d75f9ee5"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -347,6 +347,51 @@
       "nome_file_principale": "201584_CIMUNIC-17bz27l915d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8b753&nome=201584_CIMUNIC-17bz27l915d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8b762&nome=201584_CIMUNIC-17bz27l915dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "H036_2027_201564_CIMUNIC-09bg27h036d.pdf": {
+      "codice_catastale": "H036",
+      "comune": "PREMOLO",
+      "provincia": "BG",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "32",
+      "data_atto": "09/12/2026",
+      "data_pubblicazione": "21/12/2026",
+      "nome_file_principale": "201564_CIMUNIC-09bg27h036d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8a6ec&nome=201564_CIMUNIC-09bg27h036d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8a6d2&nome=201564_CIMUNIC-09bg27h036dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "B938_2027_201631_CIMUNIC-09mi27b938d.pdf": {
+      "codice_catastale": "B938",
+      "comune": "CASARILE",
+      "provincia": "MI",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "37",
+      "data_atto": "09/12/2026",
+      "data_pubblicazione": "21/12/2026",
+      "nome_file_principale": "201631_CIMUNIC-09mi27b938d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d93317&nome=201631_CIMUNIC-09mi27b938d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d93622&nome=201631_CIMUNIC-09mi27b938dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "H236_2027_201525_CIMUNIC-17bz27h236d.pdf": {
+      "codice_catastale": "H236",
+      "comune": "RENON",
+      "provincia": "BZ",
+      "regione": "Trentino alto adige",
+      "anno": "2027",
+      "numero_atto": "55",
+      "data_atto": "26/11/2026",
+      "data_pubblicazione": "21/12/2026",
+      "nome_file_principale": "201525_CIMUNIC-17bz27h236d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d88105&nome=201525_CIMUNIC-17bz27h236d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d87ce8&nome=201525_CIMUNIC-17bz27h236dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
