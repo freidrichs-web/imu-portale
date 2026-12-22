@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2026_R": "e4d384f7dd709f38acd9e3adc779ad190248b88e328e6b7f24cd2cf2438a2e4d",
-    "2026_D": "1a003ddd18e68f4d30d03303dbb81949b21d21c625db35c7de44f1478b4b47ea"
+    "2026_R": "c79ca4699687efc8b619819aade319db0cac1a56267831b050e7b2bc3f4a2289",
+    "2026_D": "852075d776707ac845ba282a7a027967bcca256e45f9f6364a65b9d9d07e6c0d"
   },
   "regolamenti_links": {
     "B842_2026_199063_CIMUNIC-01aq26b842d.pdf": {
@@ -3992,6 +3992,36 @@
       "nome_file_principale": "200168_CIMUNIC-14vs26g382d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080cdef07&nome=200168_CIMUNIC-14vs26g382d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080cdf321&nome=200168_CIMUNIC-14vs26g382dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "E724_2026_201645_CIMUNIC-01aq26e724d.pdf": {
+      "codice_catastale": "E724",
+      "comune": "LUCOLI",
+      "provincia": "AQ",
+      "regione": "Abruzzo",
+      "anno": "2026",
+      "numero_atto": "19",
+      "data_atto": "24/11/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201645_CIMUNIC-01aq26e724d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d94c19&nome=201645_CIMUNIC-01aq26e724d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9500a&nome=201645_CIMUNIC-01aq26e724dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "F469_2026_201603_CIMUNIC-12al26f469d.pdf": {
+      "codice_catastale": "F469",
+      "comune": "MONTECHIARO D'ACQUI",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2026",
+      "numero_atto": "24",
+      "data_atto": "18/12/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201603_CIMUNIC-12al26f469d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8ee77&nome=201603_CIMUNIC-12al26f469d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8ee76&nome=201603_CIMUNIC-12al26f469dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
