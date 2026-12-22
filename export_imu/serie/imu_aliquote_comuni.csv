@@ -38395,11 +38395,11 @@ A984;BORDIGHERA;IM;2026;abitazione_principale_lusso;0.35;2026;delibera
 A984;BORDIGHERA;IM;2026;gruppo_d_stato;0.96;2026;delibera
 A984;BORDIGHERA;IM;2026;aree_fabbricabili;1.06;2026;delibera
 A984;BORDIGHERA;IM;2026;terreni_agricoli;0.76;2026;delibera
-A984;BORDIGHERA;IM;2027;altri_fabbricati;1.06;2026;anno_precedente
-A984;BORDIGHERA;IM;2027;abitazione_principale_lusso;0.35;2026;anno_precedente
-A984;BORDIGHERA;IM;2027;gruppo_d_stato;0.96;2026;anno_precedente
-A984;BORDIGHERA;IM;2027;aree_fabbricabili;1.06;2026;anno_precedente
-A984;BORDIGHERA;IM;2027;terreni_agricoli;0.76;2026;anno_precedente
+A984;BORDIGHERA;IM;2027;altri_fabbricati;1.06;2027;delibera
+A984;BORDIGHERA;IM;2027;abitazione_principale_lusso;0.6;2027;delibera
+A984;BORDIGHERA;IM;2027;gruppo_d_stato;1.06;2027;delibera
+A984;BORDIGHERA;IM;2027;aree_fabbricabili;1.06;2027;delibera
+A984;BORDIGHERA;IM;2027;terreni_agricoli;0.76;2027;delibera
 A986;BORDOLANO;CR;2023;altri_fabbricati;0.86;2023;delibera
 A986;BORDOLANO;CR;2023;abitazione_principale_lusso;0.5;2023;delibera
 A986;BORDOLANO;CR;2023;aree_fabbricabili;0.76;2023;delibera
@@ -71025,10 +71025,10 @@ B854;CARVICO;BG;2026;abitazione_principale_lusso;0.5;2026;delibera
 B854;CARVICO;BG;2026;gruppo_d_stato;1.0;2026;delibera
 B854;CARVICO;BG;2026;aree_fabbricabili;1.0;2026;delibera
 B854;CARVICO;BG;2026;terreni_agricoli;1.0;2024;anno_precedente
-B854;CARVICO;BG;2027;altri_fabbricati;1.0;2026;anno_precedente
-B854;CARVICO;BG;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-B854;CARVICO;BG;2027;gruppo_d_stato;1.0;2026;anno_precedente
-B854;CARVICO;BG;2027;aree_fabbricabili;1.0;2026;anno_precedente
+B854;CARVICO;BG;2027;altri_fabbricati;1.0;2027;delibera
+B854;CARVICO;BG;2027;abitazione_principale_lusso;0.5;2027;delibera
+B854;CARVICO;BG;2027;gruppo_d_stato;1.0;2027;delibera
+B854;CARVICO;BG;2027;aree_fabbricabili;1.0;2027;delibera
 B854;CARVICO;BG;2027;terreni_agricoli;1.0;2024;anno_precedente
 B856;CARZANO;TN;2014;altri_fabbricati;0.2;2014;delibera
 B856;CARZANO;TN;2014;abitazione_principale_lusso;0.6;2014;delibera
@@ -78743,10 +78743,10 @@ C063;CASTELBIANCO;SV;2026;altri_fabbricati;1.0;2025;anno_precedente
 C063;CASTELBIANCO;SV;2026;abitazione_principale_lusso;0.4;2025;anno_precedente
 C063;CASTELBIANCO;SV;2026;gruppo_d_stato;1.0;2025;anno_precedente
 C063;CASTELBIANCO;SV;2026;aree_fabbricabili;1.0;2025;anno_precedente
-C063;CASTELBIANCO;SV;2027;altri_fabbricati;1.0;2025;anno_precedente
-C063;CASTELBIANCO;SV;2027;abitazione_principale_lusso;0.4;2025;anno_precedente
-C063;CASTELBIANCO;SV;2027;gruppo_d_stato;1.0;2025;anno_precedente
-C063;CASTELBIANCO;SV;2027;aree_fabbricabili;1.0;2025;anno_precedente
+C063;CASTELBIANCO;SV;2027;altri_fabbricati;1.0;2027;delibera
+C063;CASTELBIANCO;SV;2027;abitazione_principale_lusso;0.4;2027;delibera
+C063;CASTELBIANCO;SV;2027;gruppo_d_stato;1.0;2027;delibera
+C063;CASTELBIANCO;SV;2027;aree_fabbricabili;0.0;2027;delibera
 C064;CASTEL BOGLIONE;AT;2014;altri_fabbricati;0.25;2014;delibera
 C064;CASTEL BOGLIONE;AT;2015;altri_fabbricati;0.25;2014;anno_precedente
 C064;CASTEL BOGLIONE;AT;2016;altri_fabbricati;0.25;2014;anno_precedente
@@ -80077,10 +80077,10 @@ C102;CASTEL FOCOGNANO;AR;2026;abitazione_principale_lusso;0.6;2026;delibera
 C102;CASTEL FOCOGNANO;AR;2026;gruppo_d_stato;1.01;2026;delibera
 C102;CASTEL FOCOGNANO;AR;2026;aree_fabbricabili;1.01;2026;delibera
 C102;CASTEL FOCOGNANO;AR;2026;terreni_agricoli;0.0;2024;anno_precedente
-C102;CASTEL FOCOGNANO;AR;2027;altri_fabbricati;1.01;2026;anno_precedente
-C102;CASTEL FOCOGNANO;AR;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-C102;CASTEL FOCOGNANO;AR;2027;gruppo_d_stato;1.01;2026;anno_precedente
-C102;CASTEL FOCOGNANO;AR;2027;aree_fabbricabili;1.01;2026;anno_precedente
+C102;CASTEL FOCOGNANO;AR;2027;altri_fabbricati;1.03;2027;delibera
+C102;CASTEL FOCOGNANO;AR;2027;abitazione_principale_lusso;0.6;2027;delibera
+C102;CASTEL FOCOGNANO;AR;2027;gruppo_d_stato;1.03;2027;delibera
+C102;CASTEL FOCOGNANO;AR;2027;aree_fabbricabili;1.03;2027;delibera
 C102;CASTEL FOCOGNANO;AR;2027;terreni_agricoli;0.0;2024;anno_precedente
 C103;CASTELFONDO;TN;2014;altri_fabbricati;1.06;2014;delibera
 C103;CASTELFONDO;TN;2014;abitazione_principale_lusso;0.4;2014;delibera
@@ -83893,10 +83893,10 @@ C200;CASTELVERRINO;IS;2026;abitazione_principale_lusso;0.5;2026;delibera
 C200;CASTELVERRINO;IS;2026;gruppo_d_stato;0.86;2026;delibera
 C200;CASTELVERRINO;IS;2026;aree_fabbricabili;0.86;2026;delibera
 C200;CASTELVERRINO;IS;2026;terreni_agricoli;1.06;2023;anno_precedente
-C200;CASTELVERRINO;IS;2027;altri_fabbricati;0.86;2026;anno_precedente
-C200;CASTELVERRINO;IS;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-C200;CASTELVERRINO;IS;2027;gruppo_d_stato;0.86;2026;anno_precedente
-C200;CASTELVERRINO;IS;2027;aree_fabbricabili;0.86;2026;anno_precedente
+C200;CASTELVERRINO;IS;2027;altri_fabbricati;0.86;2027;delibera
+C200;CASTELVERRINO;IS;2027;abitazione_principale_lusso;0.5;2027;delibera
+C200;CASTELVERRINO;IS;2027;gruppo_d_stato;0.86;2027;delibera
+C200;CASTELVERRINO;IS;2027;aree_fabbricabili;0.86;2027;delibera
 C200;CASTELVERRINO;IS;2027;terreni_agricoli;1.06;2023;anno_precedente
 C201;CASTELLUCCIO SUPERIORE;PZ;2014;altri_fabbricati;0.76;2014;delibera
 C201;CASTELLUCCIO SUPERIORE;PZ;2015;altri_fabbricati;0.76;2015;delibera
@@ -90127,10 +90127,10 @@ C348;CASTROREGIO;CS;2026;altri_fabbricati;0.9;2026;delibera
 C348;CASTROREGIO;CS;2026;abitazione_principale_lusso;0.4;2026;delibera
 C348;CASTROREGIO;CS;2026;gruppo_d_stato;0.9;2026;delibera
 C348;CASTROREGIO;CS;2026;aree_fabbricabili;0.9;2026;delibera
-C348;CASTROREGIO;CS;2027;altri_fabbricati;0.9;2026;anno_precedente
-C348;CASTROREGIO;CS;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-C348;CASTROREGIO;CS;2027;gruppo_d_stato;0.9;2026;anno_precedente
-C348;CASTROREGIO;CS;2027;aree_fabbricabili;0.9;2026;anno_precedente
+C348;CASTROREGIO;CS;2027;altri_fabbricati;0.9;2027;delibera
+C348;CASTROREGIO;CS;2027;abitazione_principale_lusso;0.4;2027;delibera
+C348;CASTROREGIO;CS;2027;gruppo_d_stato;0.9;2027;delibera
+C348;CASTROREGIO;CS;2027;aree_fabbricabili;0.9;2027;delibera
 C349;CASTROVILLARI;CS;2014;abitazione_principale_lusso;0.6;2014;delibera
 C349;CASTROVILLARI;CS;2014;gruppo_d_stato;1.06;2014;delibera
 C349;CASTROVILLARI;CS;2015;abitazione_principale_lusso;0.6;2015;delibera
@@ -99296,10 +99296,10 @@ C587;CETONA;SI;2026;abitazione_principale_lusso;0.6;2026;delibera
 C587;CETONA;SI;2026;gruppo_d_stato;1.06;2026;delibera
 C587;CETONA;SI;2026;aree_fabbricabili;1.06;2026;delibera
 C587;CETONA;SI;2026;terreni_agricoli;0.5;2015;anno_precedente
-C587;CETONA;SI;2027;altri_fabbricati;1.06;2026;anno_precedente
-C587;CETONA;SI;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-C587;CETONA;SI;2027;gruppo_d_stato;1.06;2026;anno_precedente
-C587;CETONA;SI;2027;aree_fabbricabili;1.06;2026;anno_precedente
+C587;CETONA;SI;2027;altri_fabbricati;1.06;2027;delibera
+C587;CETONA;SI;2027;abitazione_principale_lusso;0.6;2027;delibera
+C587;CETONA;SI;2027;gruppo_d_stato;1.06;2027;delibera
+C587;CETONA;SI;2027;aree_fabbricabili;1.06;2027;delibera
 C587;CETONA;SI;2027;terreni_agricoli;0.5;2015;anno_precedente
 C588;CETRARO;CS;2014;abitazione_principale_lusso;0.4;2014;delibera
 C588;CETRARO;CS;2014;gruppo_d_stato;1.06;2014;delibera
@@ -101825,10 +101825,10 @@ C660;CHIUSAVECCHIA;IM;2026;abitazione_principale_lusso;0.4;2026;delibera
 C660;CHIUSAVECCHIA;IM;2026;gruppo_d_stato;1.05;2026;delibera
 C660;CHIUSAVECCHIA;IM;2026;aree_fabbricabili;1.05;2026;delibera
 C660;CHIUSAVECCHIA;IM;2026;terreni_agricoli;1.06;2022;anno_precedente
-C660;CHIUSAVECCHIA;IM;2027;altri_fabbricati;1.05;2026;anno_precedente
-C660;CHIUSAVECCHIA;IM;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-C660;CHIUSAVECCHIA;IM;2027;gruppo_d_stato;1.05;2026;anno_precedente
-C660;CHIUSAVECCHIA;IM;2027;aree_fabbricabili;1.05;2026;anno_precedente
+C660;CHIUSAVECCHIA;IM;2027;altri_fabbricati;1.05;2027;delibera
+C660;CHIUSAVECCHIA;IM;2027;abitazione_principale_lusso;0.4;2027;delibera
+C660;CHIUSAVECCHIA;IM;2027;gruppo_d_stato;1.05;2027;delibera
+C660;CHIUSAVECCHIA;IM;2027;aree_fabbricabili;1.05;2027;delibera
 C660;CHIUSAVECCHIA;IM;2027;terreni_agricoli;1.06;2022;anno_precedente
 C661;CHIUSDINO;SI;2015;abitazione_principale_lusso;0.3;2015;delibera
 C661;CHIUSDINO;SI;2016;abitazione_principale_lusso;0.3;2016;delibera
@@ -113570,11 +113570,11 @@ C972;CONTROGUERRA;TE;2026;abitazione_principale_lusso;0.5;2026;delibera
 C972;CONTROGUERRA;TE;2026;gruppo_d_stato;1.06;2026;delibera
 C972;CONTROGUERRA;TE;2026;aree_fabbricabili;0.98;2026;delibera
 C972;CONTROGUERRA;TE;2026;terreni_agricoli;0.76;2026;delibera
-C972;CONTROGUERRA;TE;2027;altri_fabbricati;1.06;2026;anno_precedente
-C972;CONTROGUERRA;TE;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-C972;CONTROGUERRA;TE;2027;gruppo_d_stato;1.06;2026;anno_precedente
-C972;CONTROGUERRA;TE;2027;aree_fabbricabili;0.98;2026;anno_precedente
-C972;CONTROGUERRA;TE;2027;terreni_agricoli;0.76;2026;anno_precedente
+C972;CONTROGUERRA;TE;2027;altri_fabbricati;1.06;2027;delibera
+C972;CONTROGUERRA;TE;2027;abitazione_principale_lusso;0.5;2027;delibera
+C972;CONTROGUERRA;TE;2027;gruppo_d_stato;1.06;2027;delibera
+C972;CONTROGUERRA;TE;2027;aree_fabbricabili;0.98;2027;delibera
+C972;CONTROGUERRA;TE;2027;terreni_agricoli;0.76;2027;delibera
 C973;CONTRONE;SA;2025;altri_fabbricati;0.76;2025;delibera
 C973;CONTRONE;SA;2025;abitazione_principale_lusso;0.5;2025;delibera
 C973;CONTRONE;SA;2025;gruppo_d_stato;0.76;2025;delibera
@@ -125337,10 +125337,10 @@ D298;DIANO SAN PIETRO;IM;2026;abitazione_principale_lusso;0.2;2026;delibera
 D298;DIANO SAN PIETRO;IM;2026;gruppo_d_stato;1.06;2026;delibera
 D298;DIANO SAN PIETRO;IM;2026;aree_fabbricabili;0.76;2026;delibera
 D298;DIANO SAN PIETRO;IM;2026;terreni_agricoli;0.76;2022;anno_precedente
-D298;DIANO SAN PIETRO;IM;2027;altri_fabbricati;1.06;2026;anno_precedente
-D298;DIANO SAN PIETRO;IM;2027;abitazione_principale_lusso;0.2;2026;anno_precedente
-D298;DIANO SAN PIETRO;IM;2027;gruppo_d_stato;1.06;2026;anno_precedente
-D298;DIANO SAN PIETRO;IM;2027;aree_fabbricabili;0.76;2026;anno_precedente
+D298;DIANO SAN PIETRO;IM;2027;altri_fabbricati;1.06;2027;delibera
+D298;DIANO SAN PIETRO;IM;2027;abitazione_principale_lusso;0.2;2027;delibera
+D298;DIANO SAN PIETRO;IM;2027;gruppo_d_stato;1.06;2027;delibera
+D298;DIANO SAN PIETRO;IM;2027;aree_fabbricabili;0.76;2027;delibera
 D298;DIANO SAN PIETRO;IM;2027;terreni_agricoli;0.76;2022;anno_precedente
 D299;DICOMANO;FI;2014;altri_fabbricati;0.25;2014;delibera
 D299;DICOMANO;FI;2014;abitazione_principale_lusso;0.25;2014;delibera
@@ -133480,14 +133480,14 @@ D532;FENESTRELLE;TO;2025;altri_fabbricati;0.89;2025;delibera
 D532;FENESTRELLE;TO;2025;abitazione_principale_lusso;0.53;2025;delibera
 D532;FENESTRELLE;TO;2025;gruppo_d_stato;0.89;2025;delibera
 D532;FENESTRELLE;TO;2025;aree_fabbricabili;0.76;2025;delibera
-D532;FENESTRELLE;TO;2026;altri_fabbricati;0.89;2025;anno_precedente
-D532;FENESTRELLE;TO;2026;abitazione_principale_lusso;0.53;2025;anno_precedente
-D532;FENESTRELLE;TO;2026;gruppo_d_stato;0.89;2025;anno_precedente
-D532;FENESTRELLE;TO;2026;aree_fabbricabili;0.76;2025;anno_precedente
-D532;FENESTRELLE;TO;2027;altri_fabbricati;0.89;2025;anno_precedente
-D532;FENESTRELLE;TO;2027;abitazione_principale_lusso;0.53;2025;anno_precedente
-D532;FENESTRELLE;TO;2027;gruppo_d_stato;0.89;2025;anno_precedente
-D532;FENESTRELLE;TO;2027;aree_fabbricabili;0.76;2025;anno_precedente
+D532;FENESTRELLE;TO;2026;altri_fabbricati;0.89;2026;delibera
+D532;FENESTRELLE;TO;2026;abitazione_principale_lusso;0.53;2026;delibera
+D532;FENESTRELLE;TO;2026;gruppo_d_stato;0.89;2026;delibera
+D532;FENESTRELLE;TO;2026;aree_fabbricabili;0.76;2026;delibera
+D532;FENESTRELLE;TO;2027;altri_fabbricati;0.89;2026;anno_precedente
+D532;FENESTRELLE;TO;2027;abitazione_principale_lusso;0.53;2026;anno_precedente
+D532;FENESTRELLE;TO;2027;gruppo_d_stato;0.89;2026;anno_precedente
+D532;FENESTRELLE;TO;2027;aree_fabbricabili;0.76;2026;anno_precedente
 D537;FENIS;AO;2014;abitazione_principale_lusso;0.4;2014;delibera
 D537;FENIS;AO;2014;aree_fabbricabili;0.76;2014;delibera
 D537;FENIS;AO;2015;abitazione_principale_lusso;0.4;2015;delibera
@@ -138930,11 +138930,11 @@ D679;FONTANIVA;PD;2026;abitazione_principale_lusso;0.6;2026;delibera
 D679;FONTANIVA;PD;2026;gruppo_d_stato;1.06;2026;delibera
 D679;FONTANIVA;PD;2026;aree_fabbricabili;1.06;2026;delibera
 D679;FONTANIVA;PD;2026;terreni_agricoli;0.86;2026;delibera
-D679;FONTANIVA;PD;2027;altri_fabbricati;1.06;2026;anno_precedente
-D679;FONTANIVA;PD;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-D679;FONTANIVA;PD;2027;gruppo_d_stato;1.06;2026;anno_precedente
-D679;FONTANIVA;PD;2027;aree_fabbricabili;1.06;2026;anno_precedente
-D679;FONTANIVA;PD;2027;terreni_agricoli;0.86;2026;anno_precedente
+D679;FONTANIVA;PD;2027;altri_fabbricati;1.06;2027;delibera
+D679;FONTANIVA;PD;2027;abitazione_principale_lusso;0.6;2027;delibera
+D679;FONTANIVA;PD;2027;gruppo_d_stato;1.06;2027;delibera
+D679;FONTANIVA;PD;2027;aree_fabbricabili;1.06;2027;delibera
+D679;FONTANIVA;PD;2027;terreni_agricoli;0.86;2027;delibera
 D680;FONTE;TV;2014;altri_fabbricati;0.76;2014;delibera
 D680;FONTE;TV;2014;abitazione_principale_lusso;0.4;2014;delibera
 D680;FONTE;TV;2015;altri_fabbricati;0.76;2014;anno_precedente
@@ -154441,10 +154441,10 @@ E064;GIUSTENICE;SV;2026;abitazione_principale_lusso;0.5;2026;delibera
 E064;GIUSTENICE;SV;2026;gruppo_d_stato;1.06;2026;delibera
 E064;GIUSTENICE;SV;2026;aree_fabbricabili;1.06;2026;delibera
 E064;GIUSTENICE;SV;2026;terreni_agricoli;0.9;2018;anno_precedente
-E064;GIUSTENICE;SV;2027;altri_fabbricati;1.06;2026;anno_precedente
-E064;GIUSTENICE;SV;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-E064;GIUSTENICE;SV;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E064;GIUSTENICE;SV;2027;aree_fabbricabili;1.06;2026;anno_precedente
+E064;GIUSTENICE;SV;2027;altri_fabbricati;1.06;2027;delibera
+E064;GIUSTENICE;SV;2027;abitazione_principale_lusso;0.5;2027;delibera
+E064;GIUSTENICE;SV;2027;gruppo_d_stato;1.06;2027;delibera
+E064;GIUSTENICE;SV;2027;aree_fabbricabili;1.06;2027;delibera
 E064;GIUSTENICE;SV;2027;terreni_agricoli;0.9;2018;anno_precedente
 E065;GIUSTINO;TN;2014;altri_fabbricati;0.76;2014;delibera
 E065;GIUSTINO;TN;2014;abitazione_principale_lusso;0.46;2014;delibera
@@ -159127,10 +159127,10 @@ E188;GROGNARDO;AL;2026;abitazione_principale_lusso;0.6;2026;delibera
 E188;GROGNARDO;AL;2026;gruppo_d_stato;1.0;2026;delibera
 E188;GROGNARDO;AL;2026;aree_fabbricabili;1.0;2026;delibera
 E188;GROGNARDO;AL;2026;terreni_agricoli;0.1;2016;anno_precedente
-E188;GROGNARDO;AL;2027;altri_fabbricati;1.0;2026;anno_precedente
-E188;GROGNARDO;AL;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E188;GROGNARDO;AL;2027;gruppo_d_stato;1.0;2026;anno_precedente
-E188;GROGNARDO;AL;2027;aree_fabbricabili;1.0;2026;anno_precedente
+E188;GROGNARDO;AL;2027;altri_fabbricati;1.0;2027;delibera
+E188;GROGNARDO;AL;2027;abitazione_principale_lusso;0.6;2027;delibera
+E188;GROGNARDO;AL;2027;gruppo_d_stato;1.0;2027;delibera
+E188;GROGNARDO;AL;2027;aree_fabbricabili;1.0;2027;delibera
 E188;GROGNARDO;AL;2027;terreni_agricoli;0.1;2016;anno_precedente
 E189;GROMO;BG;2014;abitazione_principale_lusso;0.4;2014;delibera
 E189;GROMO;BG;2014;gruppo_d_stato;0.76;2014;delibera
@@ -162983,10 +162983,10 @@ E290;IMPERIA;IM;2026;altri_fabbricati;1.06;2026;delibera
 E290;IMPERIA;IM;2026;abitazione_principale_lusso;0.6;2026;delibera
 E290;IMPERIA;IM;2026;gruppo_d_stato;1.06;2026;delibera
 E290;IMPERIA;IM;2026;aree_fabbricabili;1.06;2026;delibera
-E290;IMPERIA;IM;2027;altri_fabbricati;1.06;2026;anno_precedente
-E290;IMPERIA;IM;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E290;IMPERIA;IM;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E290;IMPERIA;IM;2027;aree_fabbricabili;1.06;2026;anno_precedente
+E290;IMPERIA;IM;2027;altri_fabbricati;1.06;2027;delibera
+E290;IMPERIA;IM;2027;abitazione_principale_lusso;0.6;2027;delibera
+E290;IMPERIA;IM;2027;gruppo_d_stato;1.06;2027;delibera
+E290;IMPERIA;IM;2027;aree_fabbricabili;1.06;2027;delibera
 E291;IMPRUNETA;FI;2014;altri_fabbricati;1.06;2014;delibera
 E291;IMPRUNETA;FI;2014;abitazione_principale_lusso;0.28;2014;delibera
 E291;IMPRUNETA;FI;2015;altri_fabbricati;1.06;2014;anno_precedente
@@ -163641,10 +163641,10 @@ E311;INVERSO PINASCA;TO;2026;altri_fabbricati;0.96;2026;delibera
 E311;INVERSO PINASCA;TO;2026;abitazione_principale_lusso;0.6;2026;delibera
 E311;INVERSO PINASCA;TO;2026;gruppo_d_stato;1.06;2026;delibera
 E311;INVERSO PINASCA;TO;2026;aree_fabbricabili;0.96;2026;delibera
-E311;INVERSO PINASCA;TO;2027;altri_fabbricati;0.96;2026;anno_precedente
-E311;INVERSO PINASCA;TO;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E311;INVERSO PINASCA;TO;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E311;INVERSO PINASCA;TO;2027;aree_fabbricabili;0.96;2026;anno_precedente
+E311;INVERSO PINASCA;TO;2027;altri_fabbricati;0.96;2027;delibera
+E311;INVERSO PINASCA;TO;2027;abitazione_principale_lusso;0.6;2027;delibera
+E311;INVERSO PINASCA;TO;2027;gruppo_d_stato;1.06;2027;delibera
+E311;INVERSO PINASCA;TO;2027;aree_fabbricabili;0.96;2027;delibera
 E313;INVERUNO;MI;2014;abitazione_principale_lusso;0.5;2014;delibera
 E313;INVERUNO;MI;2014;gruppo_d_stato;0.9;2014;delibera
 E313;INVERUNO;MI;2014;terreni_agricoli;0.9;2014;delibera
@@ -167309,11 +167309,11 @@ E410;LAGOSANTO;FE;2026;abitazione_principale_lusso;0.5;2026;delibera
 E410;LAGOSANTO;FE;2026;gruppo_d_stato;1.06;2026;delibera
 E410;LAGOSANTO;FE;2026;aree_fabbricabili;1.06;2026;delibera
 E410;LAGOSANTO;FE;2026;terreni_agricoli;1.06;2026;delibera
-E410;LAGOSANTO;FE;2027;altri_fabbricati;1.06;2026;anno_precedente
-E410;LAGOSANTO;FE;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-E410;LAGOSANTO;FE;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E410;LAGOSANTO;FE;2027;aree_fabbricabili;1.06;2026;anno_precedente
-E410;LAGOSANTO;FE;2027;terreni_agricoli;1.06;2026;anno_precedente
+E410;LAGOSANTO;FE;2027;altri_fabbricati;1.06;2027;delibera
+E410;LAGOSANTO;FE;2027;abitazione_principale_lusso;0.5;2027;delibera
+E410;LAGOSANTO;FE;2027;gruppo_d_stato;1.06;2027;delibera
+E410;LAGOSANTO;FE;2027;aree_fabbricabili;1.06;2027;delibera
+E410;LAGOSANTO;FE;2027;terreni_agricoli;1.06;2027;delibera
 E412;LAGUNDO;BZ;2014;altri_fabbricati;0.76;2014;delibera
 E412;LAGUNDO;BZ;2015;altri_fabbricati;0.76;2014;anno_precedente
 E412;LAGUNDO;BZ;2016;altri_fabbricati;0.76;2016;delibera
@@ -168564,11 +168564,11 @@ E439;LANGOSCO;PV;2026;abitazione_principale_lusso;0.5;2026;delibera
 E439;LANGOSCO;PV;2026;gruppo_d_stato;1.01;2026;delibera
 E439;LANGOSCO;PV;2026;aree_fabbricabili;1.01;2026;delibera
 E439;LANGOSCO;PV;2026;terreni_agricoli;1.06;2026;delibera
-E439;LANGOSCO;PV;2027;altri_fabbricati;1.01;2026;anno_precedente
-E439;LANGOSCO;PV;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-E439;LANGOSCO;PV;2027;gruppo_d_stato;1.01;2026;anno_precedente
-E439;LANGOSCO;PV;2027;aree_fabbricabili;1.01;2026;anno_precedente
-E439;LANGOSCO;PV;2027;terreni_agricoli;1.06;2026;anno_precedente
+E439;LANGOSCO;PV;2027;altri_fabbricati;1.01;2027;delibera
+E439;LANGOSCO;PV;2027;abitazione_principale_lusso;0.5;2027;delibera
+E439;LANGOSCO;PV;2027;gruppo_d_stato;1.01;2027;delibera
+E439;LANGOSCO;PV;2027;aree_fabbricabili;1.01;2027;delibera
+E439;LANGOSCO;PV;2027;terreni_agricoli;1.06;2027;delibera
 E441;LANUSEI;OG;2014;abitazione_principale_lusso;0.4;2014;delibera
 E441;LANUSEI;OG;2014;aree_fabbricabili;0.76;2014;delibera
 E441;LANUSEI;OG;2015;abitazione_principale_lusso;0.4;2014;anno_precedente
@@ -169296,11 +169296,11 @@ E463;LA SPEZIA;SP;2026;abitazione_principale_lusso;0.6;2026;delibera
 E463;LA SPEZIA;SP;2026;gruppo_d_stato;1.06;2026;delibera
 E463;LA SPEZIA;SP;2026;aree_fabbricabili;1.06;2026;delibera
 E463;LA SPEZIA;SP;2026;terreni_agricoli;0.46;2026;delibera
-E463;LA SPEZIA;SP;2027;altri_fabbricati;1.06;2026;anno_precedente
-E463;LA SPEZIA;SP;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E463;LA SPEZIA;SP;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E463;LA SPEZIA;SP;2027;aree_fabbricabili;1.06;2026;anno_precedente
-E463;LA SPEZIA;SP;2027;terreni_agricoli;0.46;2026;anno_precedente
+E463;LA SPEZIA;SP;2027;altri_fabbricati;1.06;2027;delibera
+E463;LA SPEZIA;SP;2027;abitazione_principale_lusso;0.6;2027;delibera
+E463;LA SPEZIA;SP;2027;gruppo_d_stato;1.06;2027;delibera
+E463;LA SPEZIA;SP;2027;aree_fabbricabili;1.06;2027;delibera
+E463;LA SPEZIA;SP;2027;terreni_agricoli;0.46;2027;delibera
 E464;LAS PLASSAS;VS;2014;altri_fabbricati;0.46;2014;delibera
 E464;LAS PLASSAS;VS;2014;abitazione_principale_lusso;0.2;2014;delibera
 E464;LAS PLASSAS;VS;2014;aree_fabbricabili;0.46;2014;delibera
@@ -178789,10 +178789,10 @@ E724;LUCOLI;AQ;2026;abitazione_principale_lusso;0.6;2026;delibera
 E724;LUCOLI;AQ;2026;gruppo_d_stato;1.06;2026;delibera
 E724;LUCOLI;AQ;2026;aree_fabbricabili;1.06;2026;delibera
 E724;LUCOLI;AQ;2026;terreni_agricoli;0.76;2015;anno_precedente
-E724;LUCOLI;AQ;2027;altri_fabbricati;1.06;2026;anno_precedente
-E724;LUCOLI;AQ;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E724;LUCOLI;AQ;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E724;LUCOLI;AQ;2027;aree_fabbricabili;1.06;2026;anno_precedente
+E724;LUCOLI;AQ;2027;altri_fabbricati;1.06;2027;delibera
+E724;LUCOLI;AQ;2027;abitazione_principale_lusso;0.6;2027;delibera
+E724;LUCOLI;AQ;2027;gruppo_d_stato;1.06;2027;delibera
+E724;LUCOLI;AQ;2027;aree_fabbricabili;1.06;2027;delibera
 E724;LUCOLI;AQ;2027;terreni_agricoli;0.76;2015;anno_precedente
 E726;LUGAGNANO VAL D'ARDA;PC;2014;altri_fabbricati;0.1;2014;delibera
 E726;LUGAGNANO VAL D'ARDA;PC;2014;abitazione_principale_lusso;0.0;2014;delibera
@@ -180463,11 +180463,11 @@ E777;MACCASTORNA;LO;2026;abitazione_principale_lusso;0.6;2026;delibera
 E777;MACCASTORNA;LO;2026;gruppo_d_stato;1.06;2026;delibera
 E777;MACCASTORNA;LO;2026;aree_fabbricabili;1.06;2026;delibera
 E777;MACCASTORNA;LO;2026;terreni_agricoli;0.86;2026;delibera
-E777;MACCASTORNA;LO;2027;altri_fabbricati;0.96;2026;anno_precedente
-E777;MACCASTORNA;LO;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E777;MACCASTORNA;LO;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E777;MACCASTORNA;LO;2027;aree_fabbricabili;1.06;2026;anno_precedente
-E777;MACCASTORNA;LO;2027;terreni_agricoli;0.86;2026;anno_precedente
+E777;MACCASTORNA;LO;2027;altri_fabbricati;1.06;2027;delibera
+E777;MACCASTORNA;LO;2027;abitazione_principale_lusso;0.6;2027;delibera
+E777;MACCASTORNA;LO;2027;gruppo_d_stato;1.06;2027;delibera
+E777;MACCASTORNA;LO;2027;aree_fabbricabili;1.06;2027;delibera
+E777;MACCASTORNA;LO;2027;terreni_agricoli;1.06;2027;delibera
 E778;MACCHIA D'ISERNIA;IS;2014;abitazione_principale_lusso;0.2;2014;delibera
 E778;MACCHIA D'ISERNIA;IS;2015;abitazione_principale_lusso;0.2;2014;anno_precedente
 E778;MACCHIA D'ISERNIA;IS;2016;abitazione_principale_lusso;0.2;2014;anno_precedente
@@ -184714,11 +184714,11 @@ E884;MANERBIO;BS;2026;abitazione_principale_lusso;0.6;2026;delibera
 E884;MANERBIO;BS;2026;gruppo_d_stato;1.06;2026;delibera
 E884;MANERBIO;BS;2026;aree_fabbricabili;1.06;2026;delibera
 E884;MANERBIO;BS;2026;terreni_agricoli;1.06;2026;delibera
-E884;MANERBIO;BS;2027;altri_fabbricati;1.06;2026;anno_precedente
-E884;MANERBIO;BS;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E884;MANERBIO;BS;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E884;MANERBIO;BS;2027;aree_fabbricabili;1.06;2026;anno_precedente
-E884;MANERBIO;BS;2027;terreni_agricoli;1.06;2026;anno_precedente
+E884;MANERBIO;BS;2027;altri_fabbricati;1.06;2027;delibera
+E884;MANERBIO;BS;2027;abitazione_principale_lusso;0.6;2027;delibera
+E884;MANERBIO;BS;2027;gruppo_d_stato;1.06;2027;delibera
+E884;MANERBIO;BS;2027;aree_fabbricabili;1.06;2027;delibera
+E884;MANERBIO;BS;2027;terreni_agricoli;1.06;2027;delibera
 E885;MANFREDONIA;FG;2014;altri_fabbricati;1.06;2014;delibera
 E885;MANFREDONIA;FG;2014;abitazione_principale_lusso;0.4;2014;delibera
 E885;MANFREDONIA;FG;2014;terreni_agricoli;1.06;2014;delibera
@@ -194505,10 +194505,10 @@ F133;MERATE;LC;2026;abitazione_principale_lusso;0.6;2026;delibera
 F133;MERATE;LC;2026;gruppo_d_stato;0.89;2026;delibera
 F133;MERATE;LC;2026;aree_fabbricabili;1.06;2026;delibera
 F133;MERATE;LC;2026;terreni_agricoli;0.76;2020;anno_precedente
-F133;MERATE;LC;2027;altri_fabbricati;1.06;2026;anno_precedente
-F133;MERATE;LC;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-F133;MERATE;LC;2027;gruppo_d_stato;0.89;2026;anno_precedente
-F133;MERATE;LC;2027;aree_fabbricabili;1.06;2026;anno_precedente
+F133;MERATE;LC;2027;altri_fabbricati;1.06;2027;delibera
+F133;MERATE;LC;2027;abitazione_principale_lusso;0.6;2027;delibera
+F133;MERATE;LC;2027;gruppo_d_stato;1.04;2027;delibera
+F133;MERATE;LC;2027;aree_fabbricabili;1.06;2027;delibera
 F133;MERATE;LC;2027;terreni_agricoli;0.76;2020;anno_precedente
 F134;MERCALLO;VA;2014;abitazione_principale_lusso;0.4;2014;delibera
 F134;MERCALLO;VA;2014;gruppo_d_stato;0.96;2014;delibera
@@ -195976,11 +195976,11 @@ F171;MEZZANA RABATTONE;PV;2026;abitazione_principale_lusso;0.3;2026;delibera
 F171;MEZZANA RABATTONE;PV;2026;gruppo_d_stato;1.06;2026;delibera
 F171;MEZZANA RABATTONE;PV;2026;aree_fabbricabili;1.06;2026;delibera
 F171;MEZZANA RABATTONE;PV;2026;terreni_agricoli;0.96;2026;delibera
-F171;MEZZANA RABATTONE;PV;2027;altri_fabbricati;1.06;2026;anno_precedente
-F171;MEZZANA RABATTONE;PV;2027;abitazione_principale_lusso;0.3;2026;anno_precedente
-F171;MEZZANA RABATTONE;PV;2027;gruppo_d_stato;1.06;2026;anno_precedente
-F171;MEZZANA RABATTONE;PV;2027;aree_fabbricabili;1.06;2026;anno_precedente
-F171;MEZZANA RABATTONE;PV;2027;terreni_agricoli;0.96;2026;anno_precedente
+F171;MEZZANA RABATTONE;PV;2027;altri_fabbricati;1.06;2027;delibera
+F171;MEZZANA RABATTONE;PV;2027;abitazione_principale_lusso;0.3;2027;delibera
+F171;MEZZANA RABATTONE;PV;2027;gruppo_d_stato;1.06;2027;delibera
+F171;MEZZANA RABATTONE;PV;2027;aree_fabbricabili;1.06;2027;delibera
+F171;MEZZANA RABATTONE;PV;2027;terreni_agricoli;0.96;2027;delibera
 F172;MEZZANE DI SOTTO;VR;2014;altri_fabbricati;0.86;2014;delibera
 F172;MEZZANE DI SOTTO;VR;2014;abitazione_principale_lusso;0.4;2014;delibera
 F172;MEZZANE DI SOTTO;VR;2015;altri_fabbricati;0.76;2015;delibera
@@ -199277,10 +199277,10 @@ F265;MOGGIO;LC;2026;altri_fabbricati;0.93;2026;delibera
 F265;MOGGIO;LC;2026;abitazione_principale_lusso;0.57;2026;delibera
 F265;MOGGIO;LC;2026;gruppo_d_stato;0.93;2026;delibera
 F265;MOGGIO;LC;2026;aree_fabbricabili;0.93;2026;delibera
-F265;MOGGIO;LC;2027;altri_fabbricati;0.93;2026;anno_precedente
-F265;MOGGIO;LC;2027;abitazione_principale_lusso;0.57;2026;anno_precedente
-F265;MOGGIO;LC;2027;gruppo_d_stato;0.93;2026;anno_precedente
-F265;MOGGIO;LC;2027;aree_fabbricabili;0.93;2026;anno_precedente
+F265;MOGGIO;LC;2027;altri_fabbricati;0.93;2027;delibera
+F265;MOGGIO;LC;2027;abitazione_principale_lusso;0.57;2027;delibera
+F265;MOGGIO;LC;2027;gruppo_d_stato;0.93;2027;delibera
+F265;MOGGIO;LC;2027;aree_fabbricabili;0.93;2027;delibera
 F266;MOGGIO UDINESE;UD;2014;abitazione_principale_lusso;0.35;2014;delibera
 F266;MOGGIO UDINESE;UD;2014;aree_fabbricabili;0.76;2014;delibera
 F266;MOGGIO UDINESE;UD;2015;altri_fabbricati;0.76;2015;delibera
@@ -204032,10 +204032,10 @@ F387;MONTACUTO;AL;2026;abitazione_principale_lusso;0.38;2026;delibera
 F387;MONTACUTO;AL;2026;gruppo_d_stato;1.0;2026;delibera
 F387;MONTACUTO;AL;2026;aree_fabbricabili;0.85;2026;delibera
 F387;MONTACUTO;AL;2026;terreni_agricoli;1.0;2024;anno_precedente
-F387;MONTACUTO;AL;2027;altri_fabbricati;0.85;2026;anno_precedente
-F387;MONTACUTO;AL;2027;abitazione_principale_lusso;0.38;2026;anno_precedente
-F387;MONTACUTO;AL;2027;gruppo_d_stato;1.0;2026;anno_precedente
-F387;MONTACUTO;AL;2027;aree_fabbricabili;0.85;2026;anno_precedente
+F387;MONTACUTO;AL;2027;altri_fabbricati;0.85;2027;delibera
+F387;MONTACUTO;AL;2027;abitazione_principale_lusso;0.38;2027;delibera
+F387;MONTACUTO;AL;2027;gruppo_d_stato;1.0;2027;delibera
+F387;MONTACUTO;AL;2027;aree_fabbricabili;0.85;2027;delibera
 F387;MONTACUTO;AL;2027;terreni_agricoli;1.0;2024;anno_precedente
 F390;MONTAFIA;AT;2014;abitazione_principale_lusso;0.4;2014;delibera
 F390;MONTAFIA;AT;2015;abitazione_principale_lusso;0.4;2015;delibera
@@ -207123,10 +207123,10 @@ F468;MONTECHIARO D'ASTI;AT;2026;abitazione_principale_lusso;0.4;2026;delibera
 F468;MONTECHIARO D'ASTI;AT;2026;gruppo_d_stato;1.03;2026;delibera
 F468;MONTECHIARO D'ASTI;AT;2026;aree_fabbricabili;0.76;2026;delibera
 F468;MONTECHIARO D'ASTI;AT;2026;terreni_agricoli;0.76;2019;anno_precedente
-F468;MONTECHIARO D'ASTI;AT;2027;altri_fabbricati;1.03;2026;anno_precedente
-F468;MONTECHIARO D'ASTI;AT;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-F468;MONTECHIARO D'ASTI;AT;2027;gruppo_d_stato;1.03;2026;anno_precedente
-F468;MONTECHIARO D'ASTI;AT;2027;aree_fabbricabili;0.76;2026;anno_precedente
+F468;MONTECHIARO D'ASTI;AT;2027;altri_fabbricati;1.03;2027;delibera
+F468;MONTECHIARO D'ASTI;AT;2027;abitazione_principale_lusso;0.4;2027;delibera
+F468;MONTECHIARO D'ASTI;AT;2027;gruppo_d_stato;1.03;2027;delibera
+F468;MONTECHIARO D'ASTI;AT;2027;aree_fabbricabili;0.76;2027;delibera
 F468;MONTECHIARO D'ASTI;AT;2027;terreni_agricoli;0.76;2019;anno_precedente
 F469;MONTECHIARO D'ACQUI;AL;2014;abitazione_principale_lusso;0.4;2014;delibera
 F469;MONTECHIARO D'ACQUI;AL;2014;gruppo_d_stato;0.9;2014;delibera
@@ -208889,10 +208889,10 @@ F511;MONTEFREDANE;AV;2026;abitazione_principale_lusso;0.5;2026;delibera
 F511;MONTEFREDANE;AV;2026;gruppo_d_stato;1.06;2026;delibera
 F511;MONTEFREDANE;AV;2026;aree_fabbricabili;1.06;2026;delibera
 F511;MONTEFREDANE;AV;2026;terreni_agricoli;1.06;2024;anno_precedente
-F511;MONTEFREDANE;AV;2027;altri_fabbricati;1.06;2026;anno_precedente
-F511;MONTEFREDANE;AV;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-F511;MONTEFREDANE;AV;2027;gruppo_d_stato;1.06;2026;anno_precedente
-F511;MONTEFREDANE;AV;2027;aree_fabbricabili;1.06;2026;anno_precedente
+F511;MONTEFREDANE;AV;2027;altri_fabbricati;1.06;2027;delibera
+F511;MONTEFREDANE;AV;2027;abitazione_principale_lusso;0.5;2027;delibera
+F511;MONTEFREDANE;AV;2027;gruppo_d_stato;1.06;2027;delibera
+F511;MONTEFREDANE;AV;2027;aree_fabbricabili;1.06;2027;delibera
 F511;MONTEFREDANE;AV;2027;terreni_agricoli;1.06;2024;anno_precedente
 F512;MONTEFUSCO;AV;2014;abitazione_principale_lusso;0.6;2014;delibera
 F512;MONTEFUSCO;AV;2014;gruppo_d_stato;0.96;2014;delibera
@@ -209235,10 +209235,10 @@ F518;MONTEGIOCO;AL;2026;altri_fabbricati;1.05;2026;delibera
 F518;MONTEGIOCO;AL;2026;abitazione_principale_lusso;0.6;2026;delibera
 F518;MONTEGIOCO;AL;2026;gruppo_d_stato;1.05;2026;delibera
 F518;MONTEGIOCO;AL;2026;aree_fabbricabili;1.05;2026;delibera
-F518;MONTEGIOCO;AL;2027;altri_fabbricati;1.05;2026;anno_precedente
-F518;MONTEGIOCO;AL;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-F518;MONTEGIOCO;AL;2027;gruppo_d_stato;1.05;2026;anno_precedente
-F518;MONTEGIOCO;AL;2027;aree_fabbricabili;1.05;2026;anno_precedente
+F518;MONTEGIOCO;AL;2027;altri_fabbricati;1.05;2027;delibera
+F518;MONTEGIOCO;AL;2027;abitazione_principale_lusso;0.6;2027;delibera
+F518;MONTEGIOCO;AL;2027;gruppo_d_stato;1.05;2027;delibera
+F518;MONTEGIOCO;AL;2027;aree_fabbricabili;1.05;2027;delibera
 F519;MONTEGIORDANO;CS;2014;abitazione_principale_lusso;0.2;2014;delibera
 F519;MONTEGIORDANO;CS;2014;aree_fabbricabili;0.73;2014;delibera
 F519;MONTEGIORDANO;CS;2015;abitazione_principale_lusso;0.2;2014;anno_precedente
@@ -213409,10 +213409,10 @@ F618;MONTE SAN GIACOMO;SA;2026;abitazione_principale_lusso;0.58;2026;delibera
 F618;MONTE SAN GIACOMO;SA;2026;gruppo_d_stato;0.86;2026;delibera
 F618;MONTE SAN GIACOMO;SA;2026;aree_fabbricabili;0.86;2026;delibera
 F618;MONTE SAN GIACOMO;SA;2026;terreni_agricoli;0.76;2021;anno_precedente
-F618;MONTE SAN GIACOMO;SA;2027;altri_fabbricati;0.86;2026;anno_precedente
-F618;MONTE SAN GIACOMO;SA;2027;abitazione_principale_lusso;0.58;2026;anno_precedente
-F618;MONTE SAN GIACOMO;SA;2027;gruppo_d_stato;0.86;2026;anno_precedente
-F618;MONTE SAN GIACOMO;SA;2027;aree_fabbricabili;0.86;2026;anno_precedente
+F618;MONTE SAN GIACOMO;SA;2027;altri_fabbricati;0.86;2027;delibera
+F618;MONTE SAN GIACOMO;SA;2027;abitazione_principale_lusso;0.58;2027;delibera
+F618;MONTE SAN GIACOMO;SA;2027;gruppo_d_stato;0.86;2027;delibera
+F618;MONTE SAN GIACOMO;SA;2027;aree_fabbricabili;0.86;2027;delibera
 F618;MONTE SAN GIACOMO;SA;2027;terreni_agricoli;0.76;2021;anno_precedente
 F619;MONTE SAN GIOVANNI IN SABINA;RI;2024;abitazione_principale_lusso;0.55;2024;delibera
 F619;MONTE SAN GIOVANNI IN SABINA;RI;2024;gruppo_d_stato;0.91;2024;delibera
@@ -217243,10 +217243,10 @@ F722;MORESCO;FM;2026;altri_fabbricati;1.0;2026;delibera
 F722;MORESCO;FM;2026;abitazione_principale_lusso;0.4;2026;delibera
 F722;MORESCO;FM;2026;gruppo_d_stato;0.96;2026;delibera
 F722;MORESCO;FM;2026;aree_fabbricabili;1.06;2026;delibera
-F722;MORESCO;FM;2027;altri_fabbricati;1.0;2026;anno_precedente
-F722;MORESCO;FM;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-F722;MORESCO;FM;2027;gruppo_d_stato;0.96;2026;anno_precedente
-F722;MORESCO;FM;2027;aree_fabbricabili;1.06;2026;anno_precedente
+F722;MORESCO;FM;2027;altri_fabbricati;1.0;2027;delibera
+F722;MORESCO;FM;2027;abitazione_principale_lusso;0.4;2027;delibera
+F722;MORESCO;FM;2027;gruppo_d_stato;0.96;2027;delibera
+F722;MORESCO;FM;2027;aree_fabbricabili;1.06;2027;delibera
 F723;MORETTA;CN;2014;altri_fabbricati;0.86;2014;delibera
 F723;MORETTA;CN;2014;abitazione_principale_lusso;0.57;2014;delibera
 F723;MORETTA;CN;2015;altri_fabbricati;0.96;2015;delibera
@@ -235371,11 +235371,11 @@ G199;OVIGLIO;AL;2026;abitazione_principale_lusso;0.5;2026;delibera
 G199;OVIGLIO;AL;2026;gruppo_d_stato;1.06;2026;delibera
 G199;OVIGLIO;AL;2026;aree_fabbricabili;1.06;2026;delibera
 G199;OVIGLIO;AL;2026;terreni_agricoli;0.76;2026;delibera
-G199;OVIGLIO;AL;2027;altri_fabbricati;1.06;2026;anno_precedente
-G199;OVIGLIO;AL;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-G199;OVIGLIO;AL;2027;gruppo_d_stato;1.06;2026;anno_precedente
-G199;OVIGLIO;AL;2027;aree_fabbricabili;1.06;2026;anno_precedente
-G199;OVIGLIO;AL;2027;terreni_agricoli;0.76;2026;anno_precedente
+G199;OVIGLIO;AL;2027;altri_fabbricati;1.06;2027;delibera
+G199;OVIGLIO;AL;2027;abitazione_principale_lusso;0.5;2027;delibera
+G199;OVIGLIO;AL;2027;gruppo_d_stato;1.06;2027;delibera
+G199;OVIGLIO;AL;2027;aree_fabbricabili;1.06;2027;delibera
+G199;OVIGLIO;AL;2027;terreni_agricoli;0.76;2027;delibera
 G200;OVINDOLI;AQ;2015;gruppo_d_stato;0.8;2015;delibera
 G200;OVINDOLI;AQ;2016;gruppo_d_stato;0.8;2015;anno_precedente
 G200;OVINDOLI;AQ;2017;gruppo_d_stato;0.8;2015;anno_precedente
@@ -256278,10 +256278,10 @@ G741;PLODIO;SV;2026;altri_fabbricati;0.96;2026;delibera
 G741;PLODIO;SV;2026;abitazione_principale_lusso;0.55;2026;delibera
 G741;PLODIO;SV;2026;gruppo_d_stato;0.76;2026;delibera
 G741;PLODIO;SV;2026;aree_fabbricabili;0.96;2026;delibera
-G741;PLODIO;SV;2027;altri_fabbricati;0.96;2026;anno_precedente
-G741;PLODIO;SV;2027;abitazione_principale_lusso;0.55;2026;anno_precedente
-G741;PLODIO;SV;2027;gruppo_d_stato;0.76;2026;anno_precedente
-G741;PLODIO;SV;2027;aree_fabbricabili;0.96;2026;anno_precedente
+G741;PLODIO;SV;2027;altri_fabbricati;0.96;2027;delibera
+G741;PLODIO;SV;2027;abitazione_principale_lusso;0.55;2027;delibera
+G741;PLODIO;SV;2027;gruppo_d_stato;0.76;2027;delibera
+G741;PLODIO;SV;2027;aree_fabbricabili;0.96;2027;delibera
 G742;POCAPAGLIA;CN;2014;altri_fabbricati;0.1;2014;delibera
 G742;POCAPAGLIA;CN;2015;altri_fabbricati;0.1;2014;anno_precedente
 G742;POCAPAGLIA;CN;2016;altri_fabbricati;0.1;2014;anno_precedente
@@ -256302,10 +256302,10 @@ G742;POCAPAGLIA;CN;2026;altri_fabbricati;0.92;2026;delibera
 G742;POCAPAGLIA;CN;2026;abitazione_principale_lusso;0.6;2026;delibera
 G742;POCAPAGLIA;CN;2026;gruppo_d_stato;0.92;2026;delibera
 G742;POCAPAGLIA;CN;2026;aree_fabbricabili;0.92;2026;delibera
-G742;POCAPAGLIA;CN;2027;altri_fabbricati;0.92;2026;anno_precedente
-G742;POCAPAGLIA;CN;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-G742;POCAPAGLIA;CN;2027;gruppo_d_stato;0.92;2026;anno_precedente
-G742;POCAPAGLIA;CN;2027;aree_fabbricabili;0.92;2026;anno_precedente
+G742;POCAPAGLIA;CN;2027;altri_fabbricati;0.92;2027;delibera
+G742;POCAPAGLIA;CN;2027;abitazione_principale_lusso;0.6;2027;delibera
+G742;POCAPAGLIA;CN;2027;gruppo_d_stato;0.92;2027;delibera
+G742;POCAPAGLIA;CN;2027;aree_fabbricabili;0.92;2027;delibera
 G743;POCENIA;UD;2014;abitazione_principale_lusso;0.45;2014;delibera
 G743;POCENIA;UD;2014;gruppo_d_stato;0.83;2014;delibera
 G743;POCENIA;UD;2014;aree_fabbricabili;0.83;2014;delibera
@@ -260205,11 +260205,11 @@ G839;PONTECURONE;AL;2026;abitazione_principale_lusso;0.4;2026;delibera
 G839;PONTECURONE;AL;2026;gruppo_d_stato;1.01;2026;delibera
 G839;PONTECURONE;AL;2026;aree_fabbricabili;1.03;2026;delibera
 G839;PONTECURONE;AL;2026;terreni_agricoli;1.01;2026;delibera
-G839;PONTECURONE;AL;2027;altri_fabbricati;1.03;2026;anno_precedente
-G839;PONTECURONE;AL;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-G839;PONTECURONE;AL;2027;gruppo_d_stato;1.01;2026;anno_precedente
-G839;PONTECURONE;AL;2027;aree_fabbricabili;1.03;2026;anno_precedente
-G839;PONTECURONE;AL;2027;terreni_agricoli;1.01;2026;anno_precedente
+G839;PONTECURONE;AL;2027;altri_fabbricati;1.03;2027;delibera
+G839;PONTECURONE;AL;2027;abitazione_principale_lusso;0.4;2027;delibera
+G839;PONTECURONE;AL;2027;gruppo_d_stato;1.01;2027;delibera
+G839;PONTECURONE;AL;2027;aree_fabbricabili;1.03;2027;delibera
+G839;PONTECURONE;AL;2027;terreni_agricoli;1.01;2027;delibera
 G840;PONTEDASSIO;IM;2014;abitazione_principale_lusso;0.2;2014;delibera
 G840;PONTEDASSIO;IM;2015;abitazione_principale_lusso;0.2;2015;delibera
 G840;PONTEDASSIO;IM;2015;gruppo_d_stato;0.76;2015;delibera
@@ -307775,11 +307775,11 @@ I144;SAN SALVATORE MONFERRATO;AL;2026;abitazione_principale_lusso;0.6;2026;delib
 I144;SAN SALVATORE MONFERRATO;AL;2026;gruppo_d_stato;1.03;2026;delibera
 I144;SAN SALVATORE MONFERRATO;AL;2026;aree_fabbricabili;1.03;2026;delibera
 I144;SAN SALVATORE MONFERRATO;AL;2026;terreni_agricoli;0.9;2026;delibera
-I144;SAN SALVATORE MONFERRATO;AL;2027;altri_fabbricati;1.03;2026;anno_precedente
-I144;SAN SALVATORE MONFERRATO;AL;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-I144;SAN SALVATORE MONFERRATO;AL;2027;gruppo_d_stato;1.03;2026;anno_precedente
-I144;SAN SALVATORE MONFERRATO;AL;2027;aree_fabbricabili;1.03;2026;anno_precedente
-I144;SAN SALVATORE MONFERRATO;AL;2027;terreni_agricoli;0.9;2026;anno_precedente
+I144;SAN SALVATORE MONFERRATO;AL;2027;altri_fabbricati;1.03;2027;delibera
+I144;SAN SALVATORE MONFERRATO;AL;2027;abitazione_principale_lusso;0.6;2027;delibera
+I144;SAN SALVATORE MONFERRATO;AL;2027;gruppo_d_stato;1.03;2027;delibera
+I144;SAN SALVATORE MONFERRATO;AL;2027;aree_fabbricabili;1.03;2027;delibera
+I144;SAN SALVATORE MONFERRATO;AL;2027;terreni_agricoli;0.9;2027;delibera
 I145;SAN SALVATORE TELESINO;BN;2014;altri_fabbricati;0.87;2014;delibera
 I145;SAN SALVATORE TELESINO;BN;2014;abitazione_principale_lusso;0.4;2014;delibera
 I145;SAN SALVATORE TELESINO;BN;2014;gruppo_d_stato;0.87;2014;delibera
@@ -316598,11 +316598,11 @@ I375;SANT'URBANO;PD;2026;abitazione_principale_lusso;0.6;2026;delibera
 I375;SANT'URBANO;PD;2026;gruppo_d_stato;0.92;2026;delibera
 I375;SANT'URBANO;PD;2026;aree_fabbricabili;0.92;2026;delibera
 I375;SANT'URBANO;PD;2026;terreni_agricoli;0.84;2026;delibera
-I375;SANT'URBANO;PD;2027;altri_fabbricati;0.92;2026;anno_precedente
-I375;SANT'URBANO;PD;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-I375;SANT'URBANO;PD;2027;gruppo_d_stato;0.92;2026;anno_precedente
-I375;SANT'URBANO;PD;2027;aree_fabbricabili;0.92;2026;anno_precedente
-I375;SANT'URBANO;PD;2027;terreni_agricoli;0.84;2026;anno_precedente
+I375;SANT'URBANO;PD;2027;altri_fabbricati;0.92;2027;delibera
+I375;SANT'URBANO;PD;2027;abitazione_principale_lusso;0.6;2027;delibera
+I375;SANT'URBANO;PD;2027;gruppo_d_stato;0.92;2027;delibera
+I375;SANT'URBANO;PD;2027;aree_fabbricabili;0.92;2027;delibera
+I375;SANT'URBANO;PD;2027;terreni_agricoli;0.84;2027;delibera
 I376;SAN VALENTINO IN ABRUZZO CITERIORE;PE;2014;altri_fabbricati;0.76;2014;delibera
 I376;SAN VALENTINO IN ABRUZZO CITERIORE;PE;2015;altri_fabbricati;0.76;2015;delibera
 I376;SAN VALENTINO IN ABRUZZO CITERIORE;PE;2015;terreni_agricoli;0.4;2015;delibera
@@ -327809,10 +327809,10 @@ I678;SESSAME;AT;2026;abitazione_principale_lusso;0.6;2026;delibera
 I678;SESSAME;AT;2026;gruppo_d_stato;1.06;2026;delibera
 I678;SESSAME;AT;2026;aree_fabbricabili;1.06;2026;delibera
 I678;SESSAME;AT;2026;terreni_agricoli;1.06;2022;anno_precedente
-I678;SESSAME;AT;2027;altri_fabbricati;1.06;2026;anno_precedente
-I678;SESSAME;AT;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-I678;SESSAME;AT;2027;gruppo_d_stato;1.06;2026;anno_precedente
-I678;SESSAME;AT;2027;aree_fabbricabili;1.06;2026;anno_precedente
+I678;SESSAME;AT;2027;altri_fabbricati;1.06;2027;delibera
+I678;SESSAME;AT;2027;abitazione_principale_lusso;0.6;2027;delibera
+I678;SESSAME;AT;2027;gruppo_d_stato;1.06;2027;delibera
+I678;SESSAME;AT;2027;aree_fabbricabili;1.06;2027;delibera
 I678;SESSAME;AT;2027;terreni_agricoli;1.06;2022;anno_precedente
 I679;SESSANO DEL MOLISE;IS;2015;altri_fabbricati;0.86;2015;delibera
 I679;SESSANO DEL MOLISE;IS;2015;abitazione_principale_lusso;0.2;2015;delibera
@@ -349360,10 +349360,10 @@ L252;TORRE BORMIDA;CN;2026;abitazione_principale_lusso;0.4;2026;delibera
 L252;TORRE BORMIDA;CN;2026;gruppo_d_stato;0.86;2026;delibera
 L252;TORRE BORMIDA;CN;2026;aree_fabbricabili;0.76;2026;delibera
 L252;TORRE BORMIDA;CN;2026;terreni_agricoli;0.86;2020;anno_precedente
-L252;TORRE BORMIDA;CN;2027;altri_fabbricati;0.86;2026;anno_precedente
-L252;TORRE BORMIDA;CN;2027;abitazione_principale_lusso;0.4;2026;anno_precedente
-L252;TORRE BORMIDA;CN;2027;gruppo_d_stato;0.86;2026;anno_precedente
-L252;TORRE BORMIDA;CN;2027;aree_fabbricabili;0.76;2026;anno_precedente
+L252;TORRE BORMIDA;CN;2027;altri_fabbricati;0.86;2027;delibera
+L252;TORRE BORMIDA;CN;2027;abitazione_principale_lusso;0.4;2027;delibera
+L252;TORRE BORMIDA;CN;2027;gruppo_d_stato;0.86;2027;delibera
+L252;TORRE BORMIDA;CN;2027;aree_fabbricabili;0.76;2027;delibera
 L252;TORRE BORMIDA;CN;2027;terreni_agricoli;0.86;2020;anno_precedente
 L253;TORREBRUNA;CH;2015;aree_fabbricabili;0.76;2015;delibera
 L253;TORREBRUNA;CH;2016;aree_fabbricabili;0.76;2015;anno_precedente
@@ -381888,11 +381888,11 @@ M136;VOTTIGNASCO;CN;2026;abitazione_principale_lusso;0.6;2026;delibera
 M136;VOTTIGNASCO;CN;2026;gruppo_d_stato;0.86;2026;delibera
 M136;VOTTIGNASCO;CN;2026;aree_fabbricabili;1.02;2026;delibera
 M136;VOTTIGNASCO;CN;2026;terreni_agricoli;0.92;2026;delibera
-M136;VOTTIGNASCO;CN;2027;altri_fabbricati;1.02;2026;anno_precedente
-M136;VOTTIGNASCO;CN;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-M136;VOTTIGNASCO;CN;2027;gruppo_d_stato;0.86;2026;anno_precedente
-M136;VOTTIGNASCO;CN;2027;aree_fabbricabili;1.02;2026;anno_precedente
-M136;VOTTIGNASCO;CN;2027;terreni_agricoli;0.92;2026;anno_precedente
+M136;VOTTIGNASCO;CN;2027;altri_fabbricati;1.016;2027;delibera
+M136;VOTTIGNASCO;CN;2027;abitazione_principale_lusso;0.6;2027;delibera
+M136;VOTTIGNASCO;CN;2027;gruppo_d_stato;0.86;2027;delibera
+M136;VOTTIGNASCO;CN;2027;aree_fabbricabili;1.02;2027;delibera
+M136;VOTTIGNASCO;CN;2027;terreni_agricoli;0.92;2027;delibera
 M138;ZACCANOPOLI;VV;2020;abitazione_principale_lusso;0.4;2020;delibera
 M138;ZACCANOPOLI;VV;2021;abitazione_principale_lusso;0.4;2020;anno_precedente
 M138;ZACCANOPOLI;VV;2022;abitazione_principale_lusso;0.5;2022;delibera
