@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "ae3907e0008291c0299f08c221ec7ff47d6c35fc03a53fb5dc0103afde5b8a5c",
-    "2027_D": "6e32ff703128569ff7a97d5223f430cc4b12736a6bc968bff9d8316a7e19b0bd"
+    "2027_R": "1e0b96b9de91d4b5bc3fac002cf4f169c64b24e8dd7d3dd9f68cfe625ec88c1c",
+    "2027_D": "eb2bdb83eb04ae1575ff804923a5e95c4acfd812b2a153d7f84b5cb3f0338889"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -392,6 +392,66 @@
       "nome_file_principale": "201525_CIMUNIC-17bz27h236d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d88105&nome=201525_CIMUNIC-17bz27h236d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d87ce8&nome=201525_CIMUNIC-17bz27h236dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "B672_2027_201646_CIMUNIC-01aq27b672d.pdf": {
+      "codice_catastale": "B672",
+      "comune": "CAPORCIANO",
+      "provincia": "AQ",
+      "regione": "Abruzzo",
+      "anno": "2027",
+      "numero_atto": "16",
+      "data_atto": "25/11/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201646_CIMUNIC-01aq27b672d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9515d&nome=201646_CIMUNIC-01aq27b672d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d950f8&nome=201646_CIMUNIC-01aq27b672dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "B179_2027_201590_CIMUNIC-12al27b179d.pdf": {
+      "codice_catastale": "B179",
+      "comune": "BRIGNANO-FRASCATA",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "14",
+      "data_atto": "27/11/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201590_CIMUNIC-12al27b179d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8e987&nome=201590_CIMUNIC-12al27b179d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8e986&nome=201590_CIMUNIC-12al27b179dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "C503_2027_201587_CIMUNIC-12al27c503d.pdf": {
+      "codice_catastale": "C503",
+      "comune": "CERESETO",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "20",
+      "data_atto": "11/12/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201587_CIMUNIC-12al27c503d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8c87f&nome=201587_CIMUNIC-12al27c503d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8cb5f&nome=201587_CIMUNIC-12al27c503dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L403_2027_201588_CIMUNIC-12al27l403d.pdf": {
+      "codice_catastale": "L403",
+      "comune": "TREVILLE",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "29",
+      "data_atto": "14/12/2026",
+      "data_pubblicazione": "22/12/2026",
+      "nome_file_principale": "201588_CIMUNIC-12al27l403d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8cd13&nome=201588_CIMUNIC-12al27l403d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8cbff&nome=201588_CIMUNIC-12al27l403dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
