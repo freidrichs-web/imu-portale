@@ -5,6 +5,7 @@ import glob
 import json
 import os
 import re
+import unicodedata
 import signal
 import time
 from collections import defaultdict
@@ -13,7 +14,7 @@ from urllib.parse import urlencode
 
 import testo_imu
 
-VERSIONE_SCRIPT = "VERSIONE_TABELLA_PROSPETTO_V15_TESTO_V2"
+VERSIONE_SCRIPT = "VERSIONE_TABELLA_PROSPETTO_V15_TESTO_V4"
 ATTIS_DIR = "atti_imu_delibere"
 MANIFEST_DIR = "manifest_imu"
 EXPORT_DIR = "export_imu"
@@ -32,18 +33,16 @@ DOWNLOAD_LIB_URL = (
 # viene da una versione precedente dell'estrazione e il PDF, se presente su disco, viene rielaborato.
 METODI_ATTUALI = {
     "tabella_prospetto",
-    "testo_libero_v3_pypdf",
-    "testo_libero_v3_pdfplumber",
-    "testo_libero_v3_ocr",
+    "testo_libero_v4_pypdf",
+    "testo_libero_v4_pdfplumber",
+    "testo_libero_v4_ocr",
     "nessun_testo",
 }
-# Lettore v3 (dicembre 2026): "aliquota pari al ...", ILIA del Friuli Venezia Giulia, testo con il font spostato,
-# esclusione degli intervalli e delle aliquote di legge citate. Le delibere lette con la v2 che hanno già
-# aliquote restano valide; si rileggono solo quelle senza aliquote.
+# Lettore v4 (dicembre 2026): tabelle senza unità accanto ai numeri, aliquota ordinaria scritta per esclusione
+# ("Altri fabbricati (diversi dall'abitazione principale...)", prima finiva tra le abitazioni principali),
+# OCR quando il testo del PDF è illeggibile, delibere che confermano le aliquote dell'anno prima.
+# La correzione delle fattispecie riguarda anche le delibere già lette: si rileggono tutte.
 METODI_VALIDI_SE_OK = {
-    "testo_libero_v2_pypdf",
-    "testo_libero_v2_pdfplumber",
-    "testo_libero_v2_ocr",
 }
 
 
@@ -111,55 +110,74 @@ def risolvi_url_delibera(meta: Dict[str, Any], nome_file: str) -> str:
     return ""
 
 
+_PAROLE_ITALIANE = re.compile(r"\b(?:di|del|della|delle|dei|che|il|la|le|per|con|comune|consiglio|aliquot\w*|anno|imposta|"
+                              r"mille|cento|deliberazione|delibera|art|legge)\b", flags=re.IGNORECASE)
+
+
+def _testo_leggibile(testo: str, pagine: int) -> bool:
+    """Testo estratto utilizzabile: abbastanza testo per pagina e parole italiane comuni (non i codici dei
+    caratteri "/1 /2 /3", lettere spostate o solo il timbro della firma digitale su una scansione)."""
+    pulito = re.sub(r"\s+", "", testo)
+    if len(pulito) < 60:
+        return False
+    if pagine >= 2 and len(pulito) < 250 * pagine * 0.5:
+        return False
+    return len(_PAROLE_ITALIANE.findall(testo)) >= max(5, len(pulito) // 250)
+
+
+def _ocr_pdf(pdf_path: str) -> str:
+    import pytesseract
+    from pdf2image import convert_from_path
+
+    images = convert_from_path(pdf_path, dpi=OCR_DPI, first_page=1, last_page=MAX_PAGINE_OCR, thread_count=1)
+    parti = []
+    for img in images:
+        txt = pytesseract.image_to_string(img, lang="ita", config="--psm 6")
+        if txt:
+            parti.append(txt)
+    return "\n".join(parti).strip()
+
+
 def estrai_testo_pdf(pdf_path: str) -> tuple[str, str]:
-    testo = ""
+    """Testo della delibera: dal PDF (pypdf, poi pdfplumber); se il testo non è leggibile (scansione con il
+    solo timbro, caratteri codificati male) si passa all'OCR e si tiene la lettura con più parole italiane."""
+    letture: List[tuple[str, str]] = []
+    pagine = 1
     try:
         import pypdf
 
         reader = pypdf.PdfReader(pdf_path)
-        parti = [(page.extract_text() or "") for page in reader.pages]
-        testo = "\n".join(parti).strip()
-        if len(re.sub(r"\s+", "", testo)) >= 60:
+        pagine = len(reader.pages)
+        testo = unicodedata.normalize("NFKC", "\n".join((page.extract_text() or "") for page in reader.pages).strip())
+        if _testo_leggibile(testo, pagine):
             return testo, "testo_libero_pypdf"
+        letture.append((testo, "testo_libero_pypdf"))
     except Exception:
         pass
 
     try:
         import pdfplumber
 
-        parti = []
         with pdfplumber.open(pdf_path) as pdf:
-            for page in pdf.pages:
-                parti.append(page.extract_text() or "")
-        testo = "\n".join(parti).strip()
-        if len(re.sub(r"\s+", "", testo)) >= 60:
+            pagine = max(pagine, len(pdf.pages))
+            testo = unicodedata.normalize("NFKC", "\n".join((page.extract_text() or "") for page in pdf.pages).strip())
+        if _testo_leggibile(testo, pagine):
             return testo, "testo_libero_pdfplumber"
+        letture.append((testo, "testo_libero_pdfplumber"))
     except Exception:
         pass
 
     try:
-        import pytesseract
-        from pdf2image import convert_from_path
-
-        images = convert_from_path(
-            pdf_path,
-            dpi=OCR_DPI,
-            first_page=1,
-            last_page=MAX_PAGINE_OCR,
-            thread_count=1,
-        )
-        ocr_parti = []
-        for img in images:
-            txt = pytesseract.image_to_string(img, lang="ita", config="--psm 6")
-            if txt:
-                ocr_parti.append(txt)
-        testo_ocr = "\n".join(ocr_parti).strip()
-        if testo_ocr:
-            return testo_ocr, "testo_libero_ocr"
+        testo = _ocr_pdf(pdf_path)
+        if testo:
+            letture.append((testo, "testo_libero_ocr"))
     except Exception:
         pass
 
-    return testo, "nessun_testo"
+    letture = [l for l in letture if l[0].strip()]
+    if not letture:
+        return "", "nessun_testo"
+    return max(letture, key=lambda l: (len(_PAROLE_ITALIANE.findall(l[0])), len(l[0])))
 
 
 def normalizza_aliquota(valore_str: str) -> float | None:
@@ -488,10 +506,16 @@ def _elabora_singolo_pdf(
             }
             return anno, riep_row, []
         # versione del lettore nel metodo: le delibere lette con un lettore precedente vengono rilette
-        metodo_testo = metodo_testo.replace("testo_libero_", "testo_libero_v3_")
+        metodo_testo = metodo_testo.replace("testo_libero_", "testo_libero_v4_")
         estratte = testo_imu.aliquote_da_testo(testo)
 
-    stato = "ok" if estratte else "nessuna_aliquota_riconosciuta"
+    if estratte:
+        stato = "ok"
+    elif metodo_testo != "tabella_prospetto" and testo_imu.conferma_aliquote_precedenti(testo):
+        # conferma senza i valori: per legge restano quelle dell'anno prima (la serie storica le riporta)
+        stato = "conferma_aliquote_precedenti"
+    else:
+        stato = "nessuna_aliquota_riconosciuta"
     riep_row = {
         "codice_catastale": pulisci_testo_csv(cc),
         "comune": pulisci_testo_csv(comune),

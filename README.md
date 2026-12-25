@@ -12,6 +12,9 @@ Formato di tutti i CSV: UTF-8, separatore `;`, così le virgole dei numeri non s
 - `aliquote_imu_categorie_<anno>.csv`: una riga per aliquota (comune, fattispecie, aliquota, link della delibera).
   - `modalita_estrazione = tabella_prospetto`: letta dal prospetto ministeriale standard (dal 2025), affidabile.
   - `modalita_estrazione = testo_libero`: letta dal testo della delibera (anni prima del 2025, IMIS/GIS del Trentino-Alto Adige), da verificare. Il lettore (`testo_imu.py`) riconosce "%", "‰", "per mille", "per cento" e le tabelle con l'unità nell'intestazione; scarta le aliquote TASI/TARI delle delibere IUC, i limiti di legge, le quote dello Stato e le riduzioni; usa il dispositivo (dopo "DELIBERA") quando contiene aliquote.
+  - `modalita_estrazione = testo_tabella`: numero di una tabella che non scrive l'unità accanto al valore ("Aree fabbricabili 10,60"); l'unità è quella dell'intestazione o, se manca, per mille quando un valore supera 1,2. Usata solo per le fattispecie che il testo non dà già.
+  - Lettore v4: l'aliquota ordinaria scritta per esclusione ("Altri fabbricati (diversi dall'abitazione principale...)", "Immobili diversi da...") non finisce più tra le abitazioni principali; se il testo del PDF è illeggibile (codici dei caratteri, solo il timbro su una scansione) si usa l'OCR; si riuniscono le parole spezzate dall'OCR ("A liquota", "im m obili").
+  - `stato_estrazione = conferma_aliquote_precedenti`: la delibera conferma le aliquote dell'anno prima senza riscriverle; nella serie storica valgono quelle dell'ultimo anno deliberato.
   - `unita_misura`: `percentuale`, `per_mille`, `flag_si_no` (assimilazione anziani/disabili), `esente`.
   - Le righe con condizioni (aliquote diversificate) hanno la descrizione nella forma `fattispecie - condizioni`.
 - `riepilogo_imu_comuni_<anno>.csv`: una riga per delibera, con `url_delibera` e l'esito dell'estrazione.
