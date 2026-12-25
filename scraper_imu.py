@@ -478,22 +478,34 @@ def main():
 
         csv_key_d = f"{anno}_D"
         print(f"[DELIBERE ALIQUOTE] Indice CSV IMU {anno}...", flush=True)
-        try:
-            r_csv_d = session.get(
-                CSV_ENDPOINT, params={"tipo": "D", "anno": anno}, timeout=90
-            )
-            r_csv_d.raise_for_status()
-        except Exception as e:
-            print(f"  Indice delibere non disponibile per {anno}: {e}", flush=True)
+        raw_d = b""
+        csv_path_d = os.path.join(INDICI_DIR, f"imu_delibere_{anno}.csv")
+        # il sito del MEF a volte non risponde: si riprova, poi si usa l'ultimo indice salvato nella repo
+        # (servono solo i nomi dei PDF da rileggere; i PDF si scaricano comunque dal MEF)
+        for tentativo in range(3):
+            try:
+                r_csv_d = session.get(
+                    CSV_ENDPOINT, params={"tipo": "D", "anno": anno}, timeout=90
+                )
+                r_csv_d.raise_for_status()
+                raw_d = r_csv_d.content
+                break
+            except Exception as e:
+                print(f"  Indice delibere non disponibile per {anno} (tentativo {tentativo + 1}): {e}", flush=True)
+                time.sleep(30 * (tentativo + 1))
+        if not raw_d and os.path.exists(csv_path_d):
+            print(f"  Uso l'indice delibere {anno} salvato nella repo.", flush=True)
+            with open(csv_path_d, "rb") as f:
+                raw_d = f.read()
+        if not raw_d:
+            completo = False
             continue
 
-        raw_d = r_csv_d.content
         if len(raw_d) < 100 or b"CODICE_CATASTALE" not in raw_d[:1000]:
             print(f"  Nessun dato valido nel CSV delibere {anno}", flush=True)
             continue
 
         nuovo_hash_d = hashlib.sha256(raw_d).hexdigest()
-        csv_path_d = os.path.join(INDICI_DIR, f"imu_delibere_{anno}.csv")
         with open(csv_path_d, "wb") as f:
             f.write(raw_d)
 
