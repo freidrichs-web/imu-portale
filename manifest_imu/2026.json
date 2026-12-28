@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2026_R": "c79ca4699687efc8b619819aade319db0cac1a56267831b050e7b2bc3f4a2289",
-    "2026_D": "852075d776707ac845ba282a7a027967bcca256e45f9f6364a65b9d9d07e6c0d"
+    "2026_R": "dd7a6de686fd30ebb04a87a140cc368ac9465038efd856ad6bed3edaf17e0c46",
+    "2026_D": "fbc1438cd25fedea8a53f06215c2ea388916d7a0f44dc21c2e1ccf5e98cdc9f3"
   },
   "regolamenti_links": {
     "B842_2026_199063_CIMUNIC-01aq26b842d.pdf": {
@@ -4022,6 +4022,21 @@
       "nome_file_principale": "201603_CIMUNIC-12al26f469d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8ee77&nome=201603_CIMUNIC-12al26f469d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8ee76&nome=201603_CIMUNIC-12al26f469dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "B397_2026_201503_CIMUNIC-17bz26b397d.pdf": {
+      "codice_catastale": "B397",
+      "comune": "CALDARO SULLA STRADA DEL VINO",
+      "provincia": "BZ",
+      "regione": "Trentino alto adige",
+      "anno": "2026",
+      "numero_atto": "70",
+      "data_atto": "30/11/2026",
+      "data_pubblicazione": "28/12/2026",
+      "nome_file_principale": "201503_CIMUNIC-17bz26b397d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d85dc5&nome=201503_CIMUNIC-17bz26b397d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d85daa&nome=201503_CIMUNIC-17bz26b397dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
