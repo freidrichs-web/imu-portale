@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "1e0b96b9de91d4b5bc3fac002cf4f169c64b24e8dd7d3dd9f68cfe625ec88c1c",
-    "2027_D": "9ff6fb0b3a0cc30f6c7c27686eef5e4414de1ab1d2f0fde65a0dfd82ec145cee"
+    "2027_R": "49a7e0050ce64c3bdd2ffa1b97936cae2616e61258043aa34138f93ef3974aa8",
+    "2027_D": "778a8d0db0c33951e88b5cb0d36f0515835ddec49b1584fb03fb1cc75ecbee6c"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -452,6 +452,66 @@
       "nome_file_principale": "201588_CIMUNIC-12al27l403d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8cd13&nome=201588_CIMUNIC-12al27l403d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8cbff&nome=201588_CIMUNIC-12al27l403dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L286_2027_201591_CIMUNIC-07ri27l286d.pdf": {
+      "codice_catastale": "L286",
+      "comune": "TORRI IN SABINA",
+      "provincia": "RI",
+      "regione": "Lazio",
+      "anno": "2027",
+      "numero_atto": "21",
+      "data_atto": "16/12/2026",
+      "data_pubblicazione": "28/12/2026",
+      "nome_file_principale": "201591_CIMUNIC-07ri27l286d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8eb20&nome=201591_CIMUNIC-07ri27l286d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d8eb1f&nome=201591_CIMUNIC-07ri27l286dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L380_2027_201675_CIMUNIC-09bs27l380d.pdf": {
+      "codice_catastale": "L380",
+      "comune": "TRENZANO",
+      "provincia": "BS",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "40",
+      "data_atto": "21/12/2026",
+      "data_pubblicazione": "28/12/2026",
+      "nome_file_principale": "201675_CIMUNIC-09bs27l380d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d97827&nome=201675_CIMUNIC-09bs27l380d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9746e&nome=201675_CIMUNIC-09bs27l380dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L680_2027_201673_CIMUNIC-09lc27l680d.pdf": {
+      "codice_catastale": "L680",
+      "comune": "VARENNA",
+      "provincia": "LC",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "37",
+      "data_atto": "18/12/2026",
+      "data_pubblicazione": "28/12/2026",
+      "nome_file_principale": "201673_CIMUNIC-09lc27l680d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d977b5&nome=201673_CIMUNIC-09lc27l680d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d977c8&nome=201673_CIMUNIC-09lc27l680dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "B162_2027_201630_CIMUNIC-09mi27b162d.pdf": {
+      "codice_catastale": "B162",
+      "comune": "BRESSO",
+      "provincia": "MI",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "72",
+      "data_atto": "10/12/2026",
+      "data_pubblicazione": "28/12/2026",
+      "nome_file_principale": "201630_CIMUNIC-09mi27b162d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9251f&nome=201630_CIMUNIC-09mi27b162d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d92515&nome=201630_CIMUNIC-09mi27b162dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
