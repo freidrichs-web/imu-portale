@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "826691800cc047f8b3633b71b9e1cef576e5f4990add844dc72cc90a6e59d34c",
-    "2027_D": "5cec9c76ccdb13195bf216dc35f768d7ddde07e53101a74a7e2980bc25140603"
+    "2027_R": "fc43a2d9dfbffb4af9a3b39692d398ac05ac683401984ff70d246dbba524959b",
+    "2027_D": "e58abb985382eeec26da0671b51f46b5d99cc5f681291f5ebc6ba71c31763c4f"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -647,6 +647,36 @@
       "nome_file_principale": "201741_CIMUNIC-05re27c141d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9a183&nome=201741_CIMUNIC-05re27c141d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9a193&nome=201741_CIMUNIC-05re27c141dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L752_2027_201751_CIMUNIC-09bg27l752d.pdf": {
+      "codice_catastale": "L752",
+      "comune": "VERDELLINO",
+      "provincia": "BG",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "42",
+      "data_atto": "16/12/2026",
+      "data_pubblicazione": "29/12/2026",
+      "nome_file_principale": "201751_CIMUNIC-09bg27l752d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9adfe&nome=201751_CIMUNIC-09bg27l752d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9aa94&nome=201751_CIMUNIC-09bg27l752dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L106_2027_201756_CIMUNIC-17bz27l106d.pdf": {
+      "codice_catastale": "L106",
+      "comune": "TERENTO",
+      "provincia": "BZ",
+      "regione": "Trentino alto adige",
+      "anno": "2027",
+      "numero_atto": "29",
+      "data_atto": "21/12/2026",
+      "data_pubblicazione": "29/12/2026",
+      "nome_file_principale": "201756_CIMUNIC-17bz27l106d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9afb1&nome=201756_CIMUNIC-17bz27l106d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b108&nome=201756_CIMUNIC-17bz27l106dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
