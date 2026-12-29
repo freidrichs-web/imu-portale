@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "952af328d5cc224c15e37041dccc9c783d50c52dad1680407cea21dd2a2de064",
-    "2027_D": "d297e337d396f7af3a2c4be583d6a26ce2cae5cd2de5c910dc2e1cafc95fee4b"
+    "2027_R": "826691800cc047f8b3633b71b9e1cef576e5f4990add844dc72cc90a6e59d34c",
+    "2027_D": "5cec9c76ccdb13195bf216dc35f768d7ddde07e53101a74a7e2980bc25140603"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -632,6 +632,21 @@
       "nome_file_principale": "201678_CIMUNIC-09co27e659d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d979d2&nome=201678_CIMUNIC-09co27e659d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d979d7&nome=201678_CIMUNIC-09co27e659dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "C141_2027_201741_CIMUNIC-05re27c141d.pdf": {
+      "codice_catastale": "C141",
+      "comune": "CASTELLARANO",
+      "provincia": "RE",
+      "regione": "Emilia romagna",
+      "anno": "2027",
+      "numero_atto": "52",
+      "data_atto": "21/12/2026",
+      "data_pubblicazione": "29/12/2026",
+      "nome_file_principale": "201741_CIMUNIC-05re27c141d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9a183&nome=201741_CIMUNIC-05re27c141d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9a193&nome=201741_CIMUNIC-05re27c141dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
