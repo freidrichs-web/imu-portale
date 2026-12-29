@@ -1,7 +1,7 @@
 {
   "files": {},
   "csv_hashes": {
-    "2026_R": "dd7a6de686fd30ebb04a87a140cc368ac9465038efd856ad6bed3edaf17e0c46",
+    "2026_R": "bea377c458c94923a8055e69db6906c86c6e59cd6864dd0983e8f0fcd34de325",
     "2026_D": "fbc1438cd25fedea8a53f06215c2ea388916d7a0f44dc21c2e1ccf5e98cdc9f3"
   },
   "regolamenti_links": {
@@ -4037,6 +4037,21 @@
       "nome_file_principale": "201503_CIMUNIC-17bz26b397d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d85dc5&nome=201503_CIMUNIC-17bz26b397d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d85daa&nome=201503_CIMUNIC-17bz26b397dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "E526_2026_201738_CIMUNIC-09bs26e526d.pdf": {
+      "codice_catastale": "E526",
+      "comune": "LENO",
+      "provincia": "BS",
+      "regione": "Lombardia",
+      "anno": "2026",
+      "numero_atto": "51",
+      "data_atto": "16/12/2026",
+      "data_pubblicazione": "29/12/2026",
+      "nome_file_principale": "201738_CIMUNIC-09bs26e526d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d99cae&nome=201738_CIMUNIC-09bs26e526d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d99c9c&nome=201738_CIMUNIC-09bs26e526dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
