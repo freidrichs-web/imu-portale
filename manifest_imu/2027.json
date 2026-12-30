@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "fc43a2d9dfbffb4af9a3b39692d398ac05ac683401984ff70d246dbba524959b",
-    "2027_D": "e938ba1635760f2a3196c8cf3299c71ee6fa4217782890a278a0b38701288f89"
+    "2027_R": "a942df98b33b8c611d4e9d9bfe01f2804a65e27d92d8aa9eb62376aa76c93649",
+    "2027_D": "6b8fbb25ea1e21696006161eb55ee6459c9bf525e2e43f9a31659b9ca9a61651"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -677,6 +677,21 @@
       "nome_file_principale": "201756_CIMUNIC-17bz27l106d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9afb1&nome=201756_CIMUNIC-17bz27l106d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b108&nome=201756_CIMUNIC-17bz27l106dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "M110_2027_201760_CIMUNIC-05fe27m110d.pdf": {
+      "codice_catastale": "M110",
+      "comune": "VOGHIERA",
+      "provincia": "FE",
+      "regione": "Emilia romagna",
+      "anno": "2027",
+      "numero_atto": "36",
+      "data_atto": "30/11/2026",
+      "data_pubblicazione": "30/12/2026",
+      "nome_file_principale": "201760_CIMUNIC-05fe27m110d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b06f&nome=201760_CIMUNIC-05fe27m110d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b1a9&nome=201760_CIMUNIC-05fe27m110dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
