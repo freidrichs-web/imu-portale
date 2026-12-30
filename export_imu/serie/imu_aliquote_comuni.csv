@@ -197323,11 +197323,11 @@ F170;MEZZANA BIGLI;PV;2026;abitazione_principale_lusso;0.5;2026;delibera
 F170;MEZZANA BIGLI;PV;2026;gruppo_d_stato;1.06;2026;delibera
 F170;MEZZANA BIGLI;PV;2026;aree_fabbricabili;1.06;2026;delibera
 F170;MEZZANA BIGLI;PV;2026;terreni_agricoli;0.96;2026;delibera
-F170;MEZZANA BIGLI;PV;2027;altri_fabbricati;1.06;2026;anno_precedente
-F170;MEZZANA BIGLI;PV;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-F170;MEZZANA BIGLI;PV;2027;gruppo_d_stato;1.06;2026;anno_precedente
-F170;MEZZANA BIGLI;PV;2027;aree_fabbricabili;1.06;2026;anno_precedente
-F170;MEZZANA BIGLI;PV;2027;terreni_agricoli;0.96;2026;anno_precedente
+F170;MEZZANA BIGLI;PV;2027;altri_fabbricati;1.06;2027;delibera
+F170;MEZZANA BIGLI;PV;2027;abitazione_principale_lusso;0.5;2027;delibera
+F170;MEZZANA BIGLI;PV;2027;gruppo_d_stato;1.06;2027;delibera
+F170;MEZZANA BIGLI;PV;2027;aree_fabbricabili;1.06;2027;delibera
+F170;MEZZANA BIGLI;PV;2027;terreni_agricoli;0.96;2027;delibera
 F171;MEZZANA RABATTONE;PV;2014;altri_fabbricati;0.96;2014;delibera
 F171;MEZZANA RABATTONE;PV;2014;gruppo_d_stato;0.2;2014;delibera
 F171;MEZZANA RABATTONE;PV;2014;aree_fabbricabili;0.2;2014;delibera
@@ -205778,10 +205778,10 @@ F397;MONTAGUTO;AV;2026;altri_fabbricati;1.06;2025;anno_precedente
 F397;MONTAGUTO;AV;2026;abitazione_principale_lusso;0.6;2025;anno_precedente
 F397;MONTAGUTO;AV;2026;gruppo_d_stato;1.06;2025;anno_precedente
 F397;MONTAGUTO;AV;2026;aree_fabbricabili;0.0;2025;anno_precedente
-F397;MONTAGUTO;AV;2027;altri_fabbricati;1.06;2025;anno_precedente
-F397;MONTAGUTO;AV;2027;abitazione_principale_lusso;0.6;2025;anno_precedente
-F397;MONTAGUTO;AV;2027;gruppo_d_stato;1.06;2025;anno_precedente
-F397;MONTAGUTO;AV;2027;aree_fabbricabili;0.0;2025;anno_precedente
+F397;MONTAGUTO;AV;2027;altri_fabbricati;1.06;2027;delibera
+F397;MONTAGUTO;AV;2027;abitazione_principale_lusso;0.6;2027;delibera
+F397;MONTAGUTO;AV;2027;gruppo_d_stato;1.06;2027;delibera
+F397;MONTAGUTO;AV;2027;aree_fabbricabili;1.06;2027;delibera
 F398;MONTAIONE;FI;2014;altri_fabbricati;0.1;2014;delibera
 F398;MONTAIONE;FI;2014;abitazione_principale_lusso;0.25;2014;delibera
 F398;MONTAIONE;FI;2014;terreni_agricoli;0.1;2014;delibera
