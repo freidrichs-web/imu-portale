@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "a942df98b33b8c611d4e9d9bfe01f2804a65e27d92d8aa9eb62376aa76c93649",
-    "2027_D": "4bbe979bf5986ad52c34976629734beab574a3b1fd04b5ab494cc33ef6423518"
+    "2027_R": "4b983782991dcf3695dd9355455ddc7044e893f3504eda7326b77ff7df1ae1e1",
+    "2027_D": "6f9c9808b1e8805499ae28ec52a3d193402a6db7905d08d44766aafcd22662ba"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -692,6 +692,21 @@
       "nome_file_principale": "201760_CIMUNIC-05fe27m110d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b06f&nome=201760_CIMUNIC-05fe27m110d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b1a9&nome=201760_CIMUNIC-05fe27m110dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "E738_2027_201762_CIMUNIC-09bs27e738d.pdf": {
+      "codice_catastale": "E738",
+      "comune": "LUMEZZANE",
+      "provincia": "BS",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "67",
+      "data_atto": "21/12/2026",
+      "data_pubblicazione": "30/12/2026",
+      "nome_file_principale": "201762_CIMUNIC-09bs27e738d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b27b&nome=201762_CIMUNIC-09bs27e738d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d9b266&nome=201762_CIMUNIC-09bs27e738dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
