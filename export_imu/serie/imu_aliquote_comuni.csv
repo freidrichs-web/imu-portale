@@ -320944,7 +320944,7 @@ I431;SARENTINO;BZ;2025;aree_fabbricabili;0.76;2023;anno_precedente
 I431;SARENTINO;BZ;2026;altri_fabbricati;0.76;2026;delibera
 I431;SARENTINO;BZ;2026;gruppo_d_stato;0.62;2026;delibera
 I431;SARENTINO;BZ;2026;aree_fabbricabili;0.76;2023;anno_precedente
-I431;SARENTINO;BZ;2027;altri_fabbricati;0.76;2026;anno_precedente
+I431;SARENTINO;BZ;2027;altri_fabbricati;0.76;2027;delibera
 I431;SARENTINO;BZ;2027;gruppo_d_stato;0.62;2026;anno_precedente
 I431;SARENTINO;BZ;2027;aree_fabbricabili;0.76;2023;anno_precedente
 I432;SAREZZANO;AL;2014;altri_fabbricati;0.8;2014;delibera
@@ -377100,11 +377100,11 @@ L928;VILLA CORTESE;MI;2026;abitazione_principale_lusso;0.35;2025;anno_precedente
 L928;VILLA CORTESE;MI;2026;gruppo_d_stato;1.04;2025;anno_precedente
 L928;VILLA CORTESE;MI;2026;aree_fabbricabili;1.04;2025;anno_precedente
 L928;VILLA CORTESE;MI;2026;terreni_agricoli;1.04;2025;anno_precedente
-L928;VILLA CORTESE;MI;2027;altri_fabbricati;1.04;2025;anno_precedente
-L928;VILLA CORTESE;MI;2027;abitazione_principale_lusso;0.35;2025;anno_precedente
-L928;VILLA CORTESE;MI;2027;gruppo_d_stato;1.04;2025;anno_precedente
-L928;VILLA CORTESE;MI;2027;aree_fabbricabili;1.04;2025;anno_precedente
-L928;VILLA CORTESE;MI;2027;terreni_agricoli;1.04;2025;anno_precedente
+L928;VILLA CORTESE;MI;2027;altri_fabbricati;1.06;2027;delibera
+L928;VILLA CORTESE;MI;2027;abitazione_principale_lusso;0.35;2027;delibera
+L928;VILLA CORTESE;MI;2027;gruppo_d_stato;1.06;2027;delibera
+L928;VILLA CORTESE;MI;2027;aree_fabbricabili;1.06;2027;delibera
+L928;VILLA CORTESE;MI;2027;terreni_agricoli;1.06;2027;delibera
 L929;VILLA D'ADDA;BG;2014;altri_fabbricati;0.86;2014;delibera
 L929;VILLA D'ADDA;BG;2014;abitazione_principale_lusso;0.35;2014;delibera
 L929;VILLA D'ADDA;BG;2015;altri_fabbricati;0.86;2014;anno_precedente
